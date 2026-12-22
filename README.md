@@ -2,13 +2,17 @@
 
 ### SQL Developer | Data Engineer | ETL Developer | Python | PySpark | Azure
 
-Data professional with professional experience in **SQL Development, Database Operations, Data Transformation and Reporting**, complemented by hands-on experience building data engineering, analytics and machine learning projects.
+Data professional with **4+ years of professional experience in SQL Development, Database Operations, Data Transformation and Reporting**, complemented by hands-on experience building data engineering, data analytics and machine learning projects.
 
-Strong foundation in **SQL, relational databases, data querying, joins, aggregations, CTEs, subqueries and data manipulation**. Hands-on project experience with Python, Pandas, PySpark, Apache Spark, Delta Lake and Microsoft Azure.
+Strong foundation in **SQL, Microsoft SQL Server, T-SQL, Relational Databases, Query Development, Joins, CTEs, Subqueries, Window Functions and Data Aggregation**.
 
-Passionate about building reliable ETL pipelines, transforming raw data into structured datasets, performing data analysis and developing scalable data processing solutions.
+Hands-on project experience with **Python, Pandas, NumPy, PySpark, Apache Spark, Delta Lake and Microsoft Azure**, including Azure Data Factory (ADF), Azure Data Lake Storage Gen2 (ADLS Gen2) and Azure Databricks.
 
-### 🎯 Actively Seeking Opportunities
+Interested in developing reliable ETL/ELT pipelines, automating data processing, transforming raw data into structured datasets and building scalable data solutions.
+
+### 🎯 Career Opportunities
+
+Currently seeking full-time opportunities in:
 
 - Data Engineer
 - SQL Developer
@@ -26,46 +30,121 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 
 ## 🛠️ Technical Skills
 
-| Category | Skills & Technologies |
-|---|---|
-| Programming Languages | SQL, Python |
-| Databases | Microsoft SQL Server, Relational Databases |
-| SQL Development | SELECT, WHERE, GROUP BY, HAVING, ORDER BY, Joins, Subqueries, CTEs, Window Functions, CASE Statements, Aggregate Functions |
-| SQL Optimization | Query Performance, Query Optimization Fundamentals, Indexing Concepts |
-| Python | Data Structures, Functions, Lambda, File Handling, Exception Handling |
-| Python Libraries | Pandas, NumPy |
-| Data Engineering | ETL, ELT, Data Extraction, Data Transformation, Data Loading, Data Validation, Data Cleansing |
-| Big Data Technologies | Apache Spark, PySpark, Spark DataFrames, Delta Lake |
-| Microsoft Azure | Azure Data Factory (ADF), Azure Data Lake Storage Gen2 (ADLS Gen2), Azure Databricks, Azure Synapse Analytics |
-| Data Architecture | Medallion Architecture, Bronze-Silver-Gold, Data Lake, Incremental Loading |
-| Data Analytics | Exploratory Data Analysis (EDA), KPI Analysis, Data Modeling, Business Reporting |
-| Business Intelligence | Power BI, DAX, Microsoft Excel |
-| Machine Learning | Scikit-learn, Logistic Regression, Random Forest, Gradient Boosting |
-| Development Tools | Git, GitHub, Jupyter Notebook, Streamlit, Docker |
+### Programming & Query Languages
+- SQL
+- T-SQL
+- Python
 
-**Professional Experience:** SQL Development, Database Operations, SQL Querying and Data Reporting.
+### Database Technologies
+- Microsoft SQL Server
+- Relational Database Management Systems (RDBMS)
+- Database Querying and Data Manipulation
 
-**Hands-on Project Experience:** Python, PySpark, Apache Spark, Delta Lake, Azure Data Factory, ADLS Gen2 and Azure Databricks.
+### SQL Development
+- SQL Queries
+- Joins (INNER, LEFT, RIGHT, FULL)
+- Subqueries and Common Table Expressions (CTEs)
+- Window Functions
+- Aggregate Functions
+- GROUP BY and HAVING
+- CASE Statements
+- Stored Procedures
+- Views
+- Indexing Fundamentals
+- Query Optimization Fundamentals
 
-*Note: Cloud, Spark and advanced data engineering technologies are demonstrated through independent projects and hands-on learning, not claimed as extensive production experience.*
+### Python & Data Processing
+- Python Fundamentals
+- Data Structures and Functions
+- Lambda Functions
+- File Handling and Exception Handling
+- Pandas
+- NumPy
+- Data Cleaning and Data Manipulation
+
+### Data Engineering & ETL
+- ETL and ELT Pipelines
+- Data Extraction, Transformation and Loading
+- Data Integration
+- Data Validation and Data Quality
+- Data Cleansing and Deduplication
+- Batch Processing
+- Incremental Data Loading
+- Data Pipeline Development
+
+### Big Data Technologies
+- Apache Spark
+- PySpark
+- Spark DataFrames
+- DataFrame Transformations
+- Spark SQL
+- Data Partitioning
+- Delta Lake
+
+### Microsoft Azure
+- Azure Data Factory (ADF)
+- Azure Data Lake Storage Gen2 (ADLS Gen2)
+- Azure Databricks
+- Azure Synapse Analytics
+
+### Data Architecture
+- Medallion Architecture
+- Bronze, Silver and Gold Layers
+- Data Lake Architecture
+- Dimensional Data Modeling
+- Star Schema
+
+### Data Analytics & Business Intelligence
+- Exploratory Data Analysis (EDA)
+- KPI Analysis
+- Microsoft Power BI
+- DAX
+- Microsoft Excel
+- Business Reporting
+
+### Machine Learning
+- Scikit-learn
+- Data Preprocessing
+- Feature Engineering
+- Logistic Regression
+- Random Forest
+- Gradient Boosting
+- Model Evaluation
+
+### Development Tools
+- Git
+- GitHub
+- Jupyter Notebook
+- VS Code
+- Streamlit
+- Docker
+
+### Professional Experience vs. Project Experience
+
+**Professional Experience:**
+SQL Development, T-SQL, Database Operations, Data Transformation, SQL Querying and Reporting.
+
+**Independent Projects & Hands-on Learning:**
+Python, Pandas, PySpark, Apache Spark, Delta Lake, Azure Data Factory, ADLS Gen2 and Azure Databricks.
+
+*Note: Cloud and advanced data engineering technologies are demonstrated through independent projects and hands-on learning rather than extensive production experience.*
 
 ---
 
-## 🚀 Featured Data Engineering, Analytics & Machine Learning Projects
+## 🚀 Featured Projects
 
 ### 1. Azure Data Engineering Pipeline – Medallion Architecture
 
 **Technologies:** Azure Data Factory | ADLS Gen2 | Azure Databricks | PySpark | Delta Lake | SQL
 
-- Developed a batch data processing workflow using 1,000+ synthetic retail records.
-- Implemented Bronze, Silver and Gold layers using Medallion Architecture.
+- Developed a batch data processing pipeline using 1,000+ synthetic retail records.
+- Implemented the Bronze, Silver and Gold layers using Medallion Architecture.
 - Performed data cleansing, schema enforcement, NULL handling and duplicate removal.
-- Developed PySpark transformations to convert raw data into structured datasets.
+- Applied PySpark transformations to process and structure raw datasets.
 - Created three Gold-layer analytical datasets for sales, product and regional performance.
-- Explored incremental data loading and data partitioning strategies.
-- Practiced cloud-based data integration and data lake architecture.
+- Practiced incremental data loading and data partitioning strategies.
 
-**Project Highlights:** 1,000+ records | 3 Medallion layers | 3 Gold datasets.
+**Key Highlights:** 1,000+ records | 3 Medallion Layers | 3 Gold Datasets.
 
 🔗 [View Project Repository](https://github.com/paragpujari/Azure-Data-Engineering-Pipeline)
 
@@ -73,15 +152,15 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 
 **Technologies:** Python | PySpark | Apache Spark | Delta Lake | SQL
 
-- Developed an ETL pipeline using customer, product and order datasets.
-- Implemented Bronze, Silver and Gold data processing layers.
+- Built an ETL pipeline using customer, product and order datasets.
+- Implemented multi-layer data processing using Bronze, Silver and Gold architecture.
 - Applied schema enforcement, data type conversion, NULL handling and deduplication.
 - Integrated multiple datasets using INNER JOIN and LEFT JOIN operations.
 - Implemented data quality validation and rejected-record quarantine handling.
 - Created analytical datasets for daily sales, product performance and customer summaries.
 - Practiced Spark DataFrame transformations, aggregations and partitioning.
 
-**Project Highlights:** 3 input datasets | 3 Medallion layers | 3 Gold Delta tables.
+**Key Highlights:** 3 Input Datasets | 3 Processing Layers | 3 Gold Delta Tables.
 
 🔗 [View Project Repository](https://github.com/paragpujari/Pyspark_ETL_Bronze_Silver_Gold)
 
@@ -89,14 +168,14 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 
 **Technologies:** Python | SQL | Pandas | ETL | Data Cleaning | Data Validation
 
-- Developed data processing workflows covering Extraction, Transformation and Loading.
+- Developed ETL workflows covering data extraction, transformation and loading.
 - Used Python and Pandas for data manipulation and preprocessing.
-- Applied missing-value handling, duplicate detection and data standardization.
+- Implemented missing-value handling, duplicate detection and data standardization.
 - Integrated Python-based data processing with SQL operations.
-- Implemented SQL joins, filtering, aggregations and transformation logic.
+- Applied SQL joins, filtering, aggregations and transformation logic.
 - Practiced automating repetitive data processing activities.
 
-**Project Highlights:** Python ETL | SQL transformations | Data cleansing | Data validation | Automation.
+**Key Highlights:** Python ETL | SQL Transformations | Data Cleansing | Data Validation.
 
 🔗 [View Project Repository](https://github.com/paragpujari/pyspark-delta-lake-etl)
 
@@ -105,13 +184,13 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 **Technologies:** SQL Server | Power BI | DAX | Data Modeling | Star Schema
 
 - Analyzed 2,500+ customer support tickets across 12 months.
-- Designed a dimensional data model consisting of one fact table and four dimension tables.
-- Developed SQL queries to calculate ticket volume, backlog, resolution time and SLA compliance.
-- Analyzed customer satisfaction and agent performance.
-- Created Power BI dashboards to monitor operational KPIs and service-level trends.
-- Evaluated actual SLA performance against business targets.
+- Designed a dimensional data model with one fact table and four dimension tables.
+- Developed SQL queries to analyze ticket volume, backlog, resolution time and SLA compliance.
+- Created business KPIs to evaluate customer satisfaction and agent performance.
+- Developed Power BI dashboards to monitor operational performance and SLA trends.
+- Compared actual SLA performance against defined business targets.
 
-**Project Highlights:** 2,500+ records | 10+ SQL KPI queries | Star Schema | Power BI Dashboard.
+**Key Highlights:** 2,500+ Records | 10+ SQL KPI Queries | Star Schema | Power BI Dashboard.
 
 🔗 [View Project Repository](https://github.com/paragpujari/Customer-Support-SLA-Performance-Dashboard)
 
@@ -123,10 +202,10 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 - Performed data cleaning, preprocessing and exploratory data analysis.
 - Used SQL joins, GROUP BY, aggregate functions and CASE statements.
 - Applied Python and Pandas for data manipulation and KPI generation.
-- Analyzed sales revenue, profitability, product performance and regional trends.
-- Developed analytical summaries to support business decision-making.
+- Evaluated sales revenue, profitability, product performance and regional trends.
+- Developed analytical summaries to support data-driven business decisions.
 
-**Project Highlights:** 1,200+ records | SQL Analysis | Python | Business KPIs | Data Analytics.
+**Key Highlights:** 1,200+ Records | SQL Analysis | Python | Business KPIs.
 
 🔗 [View Project Repository](https://github.com/paragpujari/Retail-Sales-and-Profitability-Analysis)
 
@@ -139,9 +218,9 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 - Trained and compared Logistic Regression, Random Forest and Gradient Boosting models.
 - Evaluated model performance using Accuracy, Precision, Recall, F1-score and ROC-AUC.
 - Developed an interactive Streamlit application for customer churn prediction.
-- Containerized the machine learning application using Docker.
+- Containerized the application using Docker.
 
-**Project Highlights:** 7,043 records | 20 features | 3 ML models | 83% ROC-AUC.
+**Key Highlights:** 7,043 Records | 20 Features | 3 ML Models | 83% ROC-AUC.
 
 🔗 [View Project Repository](https://github.com/paragpujari/customer-churn-ml-portfolio-project)
 
@@ -149,38 +228,24 @@ Passionate about building reliable ETL pipelines, transforming raw data into str
 
 ## 📚 Current Learning & Technical Development
 
-Continuously strengthening technical knowledge through practical implementation and project-based learning.
+Continuously improving technical skills through structured learning, practical implementation and project-based development.
 
-| Area | Current Technical Focus |
+| Technology | Learning Focus |
 |---|---|
-| SQL | Advanced SQL, Joins, CTEs, Subqueries, Window Functions, Query Optimization |
-| Python | Programming Fundamentals, Data Structures, Functions, Pandas, NumPy |
-| PySpark | DataFrames, Transformations, Joins, Aggregations, Spark Fundamentals |
-| Data Engineering | ETL/ELT, Data Integration, Data Transformation, Incremental Loading |
-| Microsoft Azure | Azure Data Factory, ADLS Gen2, Azure Databricks |
-| Big Data | Apache Spark, Delta Lake, Data Partitioning |
-| Data Architecture | Medallion Architecture, Data Lake, Data Quality |
-| Data Analytics | Power BI, DAX, Excel, Exploratory Data Analysis, KPI Reporting |
-| Machine Learning | Data Preprocessing, Model Training, Model Evaluation |
+| SQL | Advanced SQL, CTEs, Window Functions, Query Optimization |
+| Python | Programming, Data Structures, Pandas, NumPy |
+| PySpark | Spark DataFrames, Transformations, Joins, Aggregations |
+| Data Engineering | ETL/ELT, Incremental Loading, Data Integration |
+| Azure | ADF, ADLS Gen2, Azure Databricks |
+| Big Data | Apache Spark, Delta Lake, Partitioning |
+| Power BI | Data Modeling, DAX, Power Query, Dashboards |
+| Machine Learning | EDA, Feature Engineering, Model Training and Evaluation |
 
 ---
 
 ## 🤝 Let's Connect
 
-I am actively looking to connect with recruiters, hiring managers and professionals working in Data Engineering, SQL Development, ETL Development and Data Analytics.
+I am interested in connecting with recruiters, hiring managers and technology professionals working in Data Engineering, SQL Development, ETL Development and Data Analytics.
 
 | Platform | Profile |
-|---|---|
-| GitHub | [github.com/paragpujari](https://github.com/paragpujari) |
-| LinkedIn | [linkedin.com/in/parag-pujari](https://www.linkedin.com/in/parag-pujari/) |
-| Portfolio | [DataSciencePortfolio](https://www.datascienceportfol.io/ParagPujari) |
-| Email | paragpujari95@gmail.com |
-
-**Open to Full-Time Opportunities:**
-
-Data Engineer | SQL Developer | ETL Developer | Python Developer | Azure Data Engineer
-
----
-
-⭐ **Learn • Build • Analyze • Improve**
-
+|---|---
