@@ -1,4 +1,5 @@
-Hi, I'm Parag Pujari 👋
+# Hi, I'm Parag Pujari 👋
+
 Data Engineer | SQL Developer | Azure · PySpark · Python
 
 4+ years of professional experience in SQL development, database operations, data transformation and reporting. I build Azure and PySpark data pipelines through independent, hands-on projects.
