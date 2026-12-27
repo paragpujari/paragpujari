@@ -8,10 +8,10 @@ With **4+ years of experience in SQL Server development, data transformation, ET
 
 📍 Hyderabad, India | 🚀 Immediate Joiner
 
-🔗 **LinkedIn:** [Your LinkedIn Profile]  
-💻 **GitHub:** [Your GitHub Profile]  
-📧 **Email:** [Your Email Address]  
-🌐 **Portfolio:** [Your Portfolio Website]
+🔗 **LinkedIn:** [[Your LinkedIn Profile]  ](https://www.linkedin.com/in/parag-pujari/)
+💻 **GitHub:** [[Your GitHub Profile]  ](https://github.com/paragpujari/paragpujari)
+📧 **Email:** paragpujari95@gmail.com  
+🌐 **Portfolio:** [[Your Portfolio Website]](https://www.datascienceportfol.io/ParagPujari)
 
 ---
 
