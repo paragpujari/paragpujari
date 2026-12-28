@@ -2,16 +2,16 @@
 
 ### Data Engineer | SQL Developer | Azure Data Engineering
 
-I specialize in transforming complex datasets into reliable, optimized data solutions that support business reporting and decision-making.
+I build reliable data solutions by transforming complex datasets into optimized data pipelines, accurate reports and actionable business insights.
 
-With **4+ years of experience in SQL Server development, data transformation, ETL processes and reporting**, along with hands-on Azure Data Engineering projects, I enjoy building scalable data pipelines and solving real-world data challenges.
+With **4+ years of experience** in SQL Server, T-SQL, ETL, data transformation and query optimization, complemented by hands-on Azure Data Engineering projects, I focus on building efficient and scalable data solutions.
 
 📍 Hyderabad, India | 🚀 Immediate Joiner
 
-🔗 **LinkedIn:** [[Your LinkedIn Profile]  ](https://www.linkedin.com/in/parag-pujari/)
-💻 **GitHub:** [[Your GitHub Profile]  ](https://github.com/paragpujari/paragpujari)
+🔗 **LinkedIn:** [linkedin.com/in/parag-pujari](https://www.linkedin.com/in/parag-pujari/)
+💻 **GitHub:** [github.com/paragpujari](https://github.com/paragpujari)
 📧 **Email:** paragpujari95@gmail.com  
-🌐 **Portfolio:** [[Your Portfolio Website]](https://www.datascienceportfol.io/ParagPujari)
+🌐 **Portfolio:** [datascienceportfol.io/ParagPujari](https://www.datascienceportfol.io/ParagPujari)
 
 ---
 
@@ -19,10 +19,10 @@ With **4+ years of experience in SQL Server development, data transformation, ET
 
 | Metric | Achievement | Description |
 |---|---:|---|
-| ⚡ Query Performance | 40% Faster | Query optimization on 10M+ record datasets |
-| ✅ Data Quality | 30% Reduction | Fewer reporting data discrepancies |
-| ⏱️ Reporting Efficiency | 35% Less Time | Reduced report preparation time |
-| 🧮 SQL Development | 100+ Queries | Complex SQL queries supporting 25+ reports |
+| ⚡ Query Performance | 40% Improvement | SQL optimization across 10M+ records |
+| ✅ Data Quality | 30% Reduction | Fewer reporting discrepancies |
+| ⏱️ Reporting Efficiency | 35% Improvement | Reduced report preparation time |
+| 🧮 SQL Development | 100+ Queries | Supporting 25+ recurring reports |
 
 ---
 
@@ -30,12 +30,12 @@ With **4+ years of experience in SQL Server development, data transformation, ET
 
 | Project | Description | Technologies |
 |---|---|---|
-| **Azure Data Engineering Pipeline** | End-to-end retail data pipeline implementing Bronze, Silver and Gold architecture. | ADF, ADLS Gen2, Databricks, Delta Lake |
-| **PySpark Medallion ETL** | Data cleansing, schema enforcement, deduplication, validation and rejected-record handling. | PySpark, Spark SQL, Delta Lake |
-| **Python & SQL ETL Automation** | Automated data extraction, cleansing, validation and loading workflows. | Python, Pandas, SQL Server |
-| **Customer Support & SLA Dashboard** | Analysed 2,500+ support tickets to track SLA compliance, backlog and customer satisfaction. | SQL Server, Power BI, DAX |
-| **Retail Sales & Profitability Analysis** | Analysed sales, profitability and regional business trends across 1,200+ orders. | SQL, Python, Power BI |
-| **Customer Churn Prediction** | Developed three machine learning models using 7,043 records, achieving 83% ROC-AUC, with an interactive application. | Scikit-learn, Streamlit, Docker |
+| **Azure Data Engineering Pipeline** | Built a Bronze-Silver-Gold data pipeline with incremental loading. | Azure Data Factory, ADLS Gen2, Databricks, Delta Lake |
+| **PySpark & Delta Lake ETL** | Implemented data cleansing, transformation, deduplication and validation. | PySpark, Spark SQL, Delta Lake |
+| **Python & SQL ETL Automation** | Automated data extraction, transformation, validation and loading. | Python, Pandas, SQL Server |
+| **Customer Support & SLA Dashboard** | Analysed 2,500+ tickets to track SLA, backlog and CSAT metrics. | SQL Server, Power BI, DAX |
+| **Retail Sales & Profitability Analysis** | Analysed sales, revenue and profitability across 1,200+ orders. | SQL, Python, Power BI |
+| **Customer Churn Prediction** | Built machine learning models using 7,043 records, achieving 83% ROC-AUC. | Python, Scikit-learn, Streamlit, Docker |
 
 ---
 
@@ -43,24 +43,24 @@ With **4+ years of experience in SQL Server development, data transformation, ET
 
 | Category | Technologies & Skills |
 |---|---|
-| **SQL & Databases** | SQL Server, T-SQL, CTEs, Window Functions, Stored Procedures, Views |
-| **Performance Optimization** | Query Optimization, Indexing, Execution Plan Analysis |
+| **SQL & Databases** | SQL Server, T-SQL, MySQL, PostgreSQL, CTEs, Joins, Window Functions, Stored Procedures, Views |
+| **Performance Optimization** | Query Tuning, Indexing, Execution Plan Analysis |
 | **Programming** | Python, Pandas, NumPy, PySpark, Spark SQL |
-| **Microsoft Azure** | Azure Data Factory, ADLS Gen2, Azure Databricks, Synapse Analytics |
-| **Data Engineering** | ETL/ELT, Incremental Loading, Data Quality, Delta Lake, Medallion Architecture |
-| **Data Modelling** | Star Schema, Snowflake Schema, Fact and Dimension Tables |
-| **Business Intelligence** | Power BI, DAX, Power Query, Advanced Excel |
+| **Microsoft Azure** | Azure Data Factory (ADF), ADLS Gen2, Azure Databricks, Synapse Analytics |
+| **Data Engineering** | ETL/ELT, Data Pipelines, Incremental Loading, Data Transformation, Data Quality |
+| **Data Warehousing** | Medallion Architecture, Dimensional Modelling, Star Schema, Snowflake Schema |
+| **Business Intelligence** | Power BI, DAX, Power Query, Microsoft Excel |
 | **Machine Learning & Tools** | Scikit-learn, Streamlit, Docker, Git, GitHub, VS Code, Jupyter Notebook |
 
 ---
 
 ## 💼 Professional Highlights
 
-- 4+ years of experience in SQL Server development and data-related projects.
-- Strong foundation in SQL querying, data transformation and reporting.
-- Hands-on experience building Azure Data Engineering portfolio projects.
-- Practical exposure to Python, PySpark, ETL automation and Power BI.
-- Interested in building efficient data pipelines and analytical solutions.
+- **4+ years** of experience in SQL Server development and data transformation.
+- Strong expertise in T-SQL, query optimization, ETL and reporting.
+- Hands-on experience building Azure Data Engineering projects.
+- Practical knowledge of Python, PySpark, Delta Lake and Power BI.
+- Focused on data quality, pipeline development and performance optimization.
 
 ---
 
@@ -85,8 +85,8 @@ With **4+ years of experience in SQL Server development, data transformation, ET
 
 ### 🤝 Let's Connect!
 
-I'm actively exploring opportunities in Data Engineering, SQL Development and Azure Data Engineering.
+I'm actively seeking opportunities in **Data Engineering, Azure Data Engineering, SQL Development and ETL Development**.
 
-If you're hiring, have relevant opportunities, or would like to collaborate on data projects, feel free to connect with me.
+Open to connecting with recruiters, hiring managers and fellow data professionals.
 
-**Let's connect, collaborate and build something impactful!**
+**Let's connect, collaborate and build impactful data solutions!**
